@@ -61,7 +61,7 @@ def create_app() -> Flask:
             {
                 "completed": min(max(completed, 0), len(STAGES)),
                 "total": len(STAGES),
-                "percent": calculate_progress(completed, len(STAGES)),
+                "percentage": calculate_progress(completed, len(STAGES)),
             }
         )
 
