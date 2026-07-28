@@ -5,10 +5,10 @@ resources:
   - ../../k8s/base
 images:
   - name: formatec-api
-    newName: ghcr.io/replace/after-first-workflow
-    newTag: bootstrap
+    newName: ghcr.io/jvo5610/m3-clase6
+    newTag: sha-3c8505944290cb1ef06f4ffdafa4a3bf3919e4c9
 labels:
   - pairs:
-      app.kubernetes.io/version: bootstrap
+      app.kubernetes.io/version: sha-3c8505944290cb1ef06f4ffdafa4a3bf3919e4c9
     includeSelectors: false
     includeTemplates: true
