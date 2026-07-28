@@ -5,7 +5,7 @@ metadata:
   labels:
     app: formatec-api
 spec:
-  replicas: two
+  replicas: 4
   strategy:
     type: RollingUpdate
     rollingUpdate:
