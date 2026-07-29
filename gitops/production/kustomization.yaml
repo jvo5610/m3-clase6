@@ -6,9 +6,9 @@ resources:
 images:
   - name: formatec-api
     newName: ghcr.io/jvo5610/m3-clase6
-    newTag: sha-3c8505944290cb1ef06f4ffdafa4a3bf3919e4c9
+    newTag: sha-d412057bc1b7ea7948001922e00fcb48ce6a4c0c
 labels:
   - pairs:
-      app.kubernetes.io/version: sha-3c8505944290cb1ef06f4ffdafa4a3bf3919e4c9
+      app.kubernetes.io/version: sha-d412057bc1b7ea7948001922e00fcb48ce6a4c0c
     includeSelectors: false
     includeTemplates: true
